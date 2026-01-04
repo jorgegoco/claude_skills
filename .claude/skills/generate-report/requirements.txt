@@ -1,0 +1,10 @@
+# Spain Weekly Weather Report Generator - Python Dependencies
+
+# HTTP requests for Open-Meteo API (free, no API key needed!)
+requests>=2.31.0
+
+# PDF generation
+reportlab>=4.0.0
+
+# Image processing (for PDF generation)
+Pillow>=10.0.0
